@@ -1,6 +1,7 @@
+
 {
   "name": "free-fire-server",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A Free Fire server emulator",
   "keywords": [
     "free-fire",
@@ -32,10 +33,10 @@
     "roomsettings-smoke": "node scripts/roomsettings-smoke.js",
     "csadvanced-smoke": "node scripts/csadvanced-smoke.js",
     "lint": "eslint . --ext .js",
-    "test": "echo \"No tests yet\" && exit 0"
+    "test": "npm run repo-smoke && npm run settle-smoke && npm run leader-smoke && npm run room-smoke && npm run roomsettings-smoke && npm run csadvanced-smoke"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=26.0.0 <27"
   },
   "dependencies": {
     "better-sqlite3": "^11.10.0",
